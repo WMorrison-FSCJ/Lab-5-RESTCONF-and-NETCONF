@@ -1,0 +1,9 @@
+LAB 5 REPORT: RESTCONF vs NETCONF
+
+Field          RESTCONF (JSON)   NETCONF (XML)
+Hostname       lab7-cat8k        lab7-cat8k
+Version        17.15             17.15
+Interfaces up  12                12
+
+Both protocols read the same YANG data; RESTCONF delivered JSON over HTTPS,
+NETCONF delivered XML over SSH.
