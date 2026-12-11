@@ -1,5 +1,6 @@
 from common import log
 
+log("LAB5_START")
 log("[STEP 2] Dev Container Started")
 
 for pkg in ("requests", "ncclient"):
